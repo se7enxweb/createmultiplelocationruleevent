@@ -1,7 +1,7 @@
 {
     "name": "se7enxweb/createmultiplelocationruleevent",
     "description": "Adds locations to content when they are created dynamicaly via workflow event. Great for savy developers!",
-    "type": "ezpublish-legacy-extension",
+    "type": "exponential-extension",
     "license": "GPL-2.0-or-later",
     "authors": [
 	{
@@ -25,6 +25,7 @@
         "se7enxweb/ezpublish-legacy-installer": "*"
     },
     "extra": {
+        "exponential": { "status": "approved" },
         "ezpublish-legacy-extension-name": "createmultiplelocationruleevent"
     }
 }

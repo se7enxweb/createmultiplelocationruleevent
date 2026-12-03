@@ -10,4 +10,4 @@ Company: Noven.fr
 
 License: GNU GPLv2 (or later)
 
-
+**Official status:** Officially Approved for Exponential 6.
