@@ -5,6 +5,14 @@
 # Note: parent class must have is_container flag set to true.
 
 [LocationsSettings]
+# enabled (default): the locations are added when the first version is published only; disabled: on every publish
+OnFirstVersionOnly=enabled
+# enabled: the location is the publishing user's own node instead of LocationsArray (disabled by default)
+AssignCurrentUserNodeLocation=disabled
+# with AssignCurrentUserNodeLocation: the first node under the user's node of a class in AssignCurrentUserNodeSubNodeClassList
+AssignCurrentUserNodeSubNodeByClass=disabled
+AssignCurrentUserNodeSubNodeClassList[]
+AssignCurrentUserNodeSubNodeClassList[]=category
 # chaines
 LocationsArray[42]=7317;7319;7321;7324
 # themes
